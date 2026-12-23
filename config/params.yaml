@@ -1,0 +1,10 @@
+motor_sim:
+  ros__parameters:
+    max_linear_velocity: 1.0
+    max_angular_velocity: 1.5
+    max_rpm: 3000.0
+    time_constant: 0.25
+    max_accel: 6000.0
+    deadband_rpm: 100.0
+    update_rate: 50.0
+    command_timeout: 0.5
